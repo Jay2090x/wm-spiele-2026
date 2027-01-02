@@ -1,13 +1,13 @@
 {
-  "updated": "2027-01-02T05:14:33Z",
+  "updated": "2027-01-02T13:12:25Z",
   "ORF": {
     "url": "https://on.orf.at/live?channel=orf1",
     "status": "ok",
-    "checked": "2027-01-02T05:14:33Z"
+    "checked": "2027-01-02T13:12:25Z"
   },
   "ServusTV": {
     "url": "https://www.servustv.com/de/page/PN0B1EC15B2FE10/servustv-live",
     "status": "ok",
-    "checked": "2027-01-02T05:14:33Z"
+    "checked": "2027-01-02T13:12:25Z"
   }
 }
